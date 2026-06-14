@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+body {
+  background-color: #F2EBE1;
+  color: #2C2C2C;
+  font-family: var(--font-sans);
+}
+
+/* Custom background animations & delicate styles for luxurious editorial journal look */
+.parchment-texture-bg {
+  background-color: #FAF7F2;
+  background-image: radial-gradient(rgba(0,0,0,0.015) 1px, transparent 0), radial-gradient(rgba(0,0,0,0.01) 1px, transparent 0);
+  background-size: 8px 8px;
+  background-position: 0 0, 4px 4px;
+}
+
+.shadow-editorial {
+  box-shadow: 0 4px 20px -2px rgba(27, 48, 34, 0.06);
+}
+
+.border-editorial {
+  border-color: #D1C7B7;
+}

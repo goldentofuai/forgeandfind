@@ -1,0 +1,6 @@
+{
+  "name": "Forge & Find Gifting Advisor",
+  "description": "A luxury editorial gifting advisor connection to vetted UK artisan makers, featuring Fern.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
